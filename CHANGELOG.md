@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 3 updates (#19)
+
 ## 0.1.5 (2026-11-17)
 
 - Actually publish the test fixture plugin: 0.1.4's fixture job was skipped because CI had already passed on the commit.
